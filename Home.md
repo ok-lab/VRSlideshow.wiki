@@ -1,1 +1,6 @@
-Welcome to the VRSlideshow wiki!
+# VR Slide show 
+1. 開発概要
+2. 開発計画
+3. 基本設計
+4. テスト結果
+5. マニュアル
