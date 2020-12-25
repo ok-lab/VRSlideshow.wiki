@@ -1,5 +1,5 @@
-# VR Slide show 
-1. 開発概要
-3. 基本設計
-4. テスト結果
-5. マニュアル
+# [VR Slide show](https://github.com/ok-lab/VRSlideshow/wiki)
+1. [開発概要](https://github.com/ok-lab/VRSlideshow/開発概要)
+1. [基本設計](https://github.com/ok-lab/VRSlideshow/基本設計)
+1. [テスト結果](https://github.com/ok-lab/VRSlideshow/テスト結果)
+1. [マニュアル](https://github.com/ok-lab/VRSlideshow/マニュアル)
